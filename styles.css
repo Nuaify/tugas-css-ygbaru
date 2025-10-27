@@ -1,0 +1,55 @@
+header {
+    margin: 0px;
+    padding: 0px;
+}
+
+.navbar {
+    background-color: #56a772;
+    padding-bottom: 50px;
+    padding-top: 50px;
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+}
+
+.navbar a {
+    font-family: 'Poppins';
+    color: rgb(234, 234, 234);
+    text-decoration: none;
+    align-content: center;
+    font-size: 18px;
+    transition: color 0.4 cubic-bezier(0.5), 0.4 cubic-bezier(0.5);
+}
+
+.navbar a:hover {
+    color:rgb(196, 209, 200)
+}
+
+.artikel {
+    background-color: rgb(255, 255, 255);
+    font-family: 'Poppins';
+    text-decoration: none;
+    transition: color 0.4 cubic-bezier(0.5), 0.4 cubic-bezier(0.5);
+}
+
+/* article text animasi 1 */
+
+.articletext a:hover {
+    color: #3f3f3f;
+}
+
+.articletext a {
+    text-decoration: none;
+    color:rgb(153, 153, 153);
+}
+
+/* article text animasi 1 */
+
+main {
+    margin-top: 30px;
+}
+
+footer {
+    margin-top: 100px;
+    font-family: 'Poppins';
+}
